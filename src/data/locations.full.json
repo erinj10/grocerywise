@@ -1,0 +1,64 @@
+[
+  {
+    "region": "NCR (Metro Manila)",
+    "provinces": [
+      {
+        "province": "Metro Manila",
+        "cities": [
+          { "city": "Quezon City", "barangays": ["Bagong Pag-asa", "Project 6", "Batasan Hills"] },
+          { "city": "Makati", "barangays": ["Poblacion", "San Lorenzo", "Makati CBD"] },
+          { "city": "Manila", "barangays": ["Tondo", "Binondo", "Ermita"] }
+        ]
+      }
+    ]
+  },
+  {
+    "region": "Region I (Ilocos Region)",
+    "provinces": [
+      {
+        "province": "Ilocos Norte",
+        "cities": [
+          { "city": "Laoag", "barangays": ["Carmen", "Rang-ay", "Barit"] },
+          { "city": "Batac", "barangays": ["Poblacion", "San Julian"] }
+        ]
+      },
+      {
+        "province": "Ilocos Sur",
+        "cities": [
+          { "city": "Vigan", "barangays": ["Calle Crisologo", "Burgos", "Santiago"] }
+        ]
+      }
+    ]
+  },
+  {
+    "region": "CALABARZON (Region IV-A)",
+    "provinces": [
+      {
+        "province": "Laguna",
+        "cities": [
+          { "city": "Calamba", "barangays": ["Poblacion", "Parian", "Real"] },
+          { "city": "San Pablo", "barangays": ["Sampaloc", "San Jose"] }
+        ]
+      },
+      {
+        "province": "Cavite",
+        "cities": [
+          { "city": "Imus", "barangays": ["Bucandala", "Anabu"] },
+          { "city": "Tagaytay", "barangays": ["Mendez", "Narra"] }
+        ]
+      }
+    ]
+  },
+  {
+    "region": "Central Visayas (Region VII)",
+    "provinces": [
+      {
+        "province": "Cebu",
+        "cities": [
+          { "city": "Cebu City", "barangays": ["Lahug", "Banilad", "Labangon"] },
+          { "city": "Mandaue", "barangays": ["Tipolo", "Looc"] }
+        ]
+      }
+    ]
+  }
+]

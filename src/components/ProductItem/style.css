@@ -1,0 +1,76 @@
+/* Normalize to match component class casing and enhance interactions */
+.ProductItem .title { line-height: 18px; }
+.ProductItem .actions button svg { pointer-events: none !important; }
+
+/* Hover lift subtle/glow effect */
+.ProductItem { transition: box-shadow 0.25s ease, transform 0.25s ease, filter 0.25s ease; }
+.ProductItem:hover { transform: translateY(-3px); filter: saturate(1.02); }
+
+/* Image crossfade safety for overlay */
+.ProductItem .imgWrapper img { display: block; }
+
+/* Skeleton shimmer for image placeholder */
+.ProductItem .skeleton {
+  border-radius: 8px;
+  background: linear-gradient(90deg, rgba(0,0,0,0.06) 25%, rgba(0,0,0,0.12) 37%, rgba(0,0,0,0.06) 63%);
+  background-size: 400% 100%;
+  animation: skeleton-loading 1.4s ease infinite;
+}
+@keyframes skeleton-loading {
+  0% { background-position: 100% 0; }
+  100% { background-position: -100% 0; }
+}
+
+/* Gradient overlay on image hover */
+.ProductItem .imgOverlay {
+  background: linear-gradient(to top, rgba(16,185,129,0.25), rgba(0,0,0,0.15) 40%, rgba(0,0,0,0));
+  pointer-events: none;
+  border-radius: 6px;
+}
+
+/* Ensure the image container scales from center and preserves pixel-clarity during GPU transforms */
+.ProductItem .img {
+  position: relative; /* container for absolutely positioned images */
+  transform-origin: center center;
+  backface-visibility: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Keep images crisp and make sure they don't cause layout shifts when switching */
+.ProductItem .img img {
+  will-change: opacity, transform;
+  -webkit-transform: translateZ(0);
+  transform: translateZ(0);
+  /* Ensure the visible crop/position is centered so scaling zooms from image center */
+  object-position: center center;
+}
+
+/* Floating price chip */
+.ProductItem .pricePill {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 2px;
+  padding: 6px 10px;
+  border-radius: 9999px;
+  background: linear-gradient(135deg, rgba(16,185,129,0.95), rgba(132,204,22,0.95));
+  box-shadow: 0 6px 14px rgba(16,185,129,0.35);
+  -webkit-backdrop-filter: saturate(1.2) blur(2px);
+  backdrop-filter: saturate(1.2) blur(2px);
+}
+
+/* Pulsing discount badge */
+.ProductItem .badgePulse { animation: pulse 1.8s infinite; }
+@keyframes pulse {
+  0%, 100% { transform: translateZ(0) scale(1); box-shadow: 0 0 0 0 rgba(16,185,129,0.45); }
+  50% { transform: translateZ(0) scale(1.03); box-shadow: 0 0 0 8px rgba(16,185,129,0.0); }
+}
+
+/* Action button hover motion */
+.ProductItem .actions button { transition: transform .2s ease, box-shadow .2s ease; }
+.ProductItem .actions button:hover { transform: translateY(-2px); box-shadow: 0 10px 18px rgba(16,185,129,0.25); }
+
+/* Soft border radius and card shadow polish (useful if CSS is applied in other contexts) */
+.ProductItem .card {
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(2, 6, 23, 0.06);
+}
