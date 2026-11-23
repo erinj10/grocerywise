@@ -1,35 +1,53 @@
-# React + Vite
+# GroceryWise: Smart Grocery Shopping App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A full-stack grocery shopping web app with budget tracking and an admin back office. Built as a group project at the Technological Institute of the Philippines, where I was the main developer.
 
-Currently, two official plugins are available:
+## Tech Stack
+- **Front end:** React
+- **Back end:** Node.js
+- **Database:** MongoDB
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Features
 
-## Expanding the ESLint configuration
+### Customer
+- Registration, login/logout, and profile management
+- Product catalog with search and filtering
+- Cart, real-time total computation, wishlist, and order history
+- Budget tracker with a dashboard that shows spending against a set budget
+- Simplified checkout
+- On-screen and email notifications (order updates, low-stock alerts, discounts, budget warnings)
+- Product ratings and feedback, return and refund requests, help and support tickets
+- Dark mode
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Admin
+- Product and inventory management
+- Customer account management, transaction oversight, and order processing
+- Sales and customer reports
+- Discount and promotion management (codes, vouchers, seasonal sales)
+- Announcements and email notifications
+- Customer support and feedback management
 
-## PayPal integration (server + client)
+### Security
+- OTP verification
+- Encryption of sensitive data
+- Activity logs with IP addresses and timestamps, plus monitoring of failed login attempts
 
-This project includes a minimal PayPal integration (server-side order creation & capture).
+## Screenshots
+[Add 2 to 3 screenshots: the product page, the budget dashboard, and the admin dashboard]
 
-Environment variables (add to your `.env` in the `server/` folder):
+## Getting Started
+```bash
+git clone https://github.com/erinj10/grocerywise.git
+cd grocerywise
+npm install
+npm start
+```
+[Check these commands. If your front end and back end are in separate folders, list the steps for each, and mention any .env settings such as the MongoDB connection string.]
 
-- `PAYPAL_CLIENT_ID` - your PayPal REST client id (Sandbox or Live)
-- `PAYPAL_SECRET` - your PayPal REST client secret
-- `CLIENT_URL` - (optional) allowed client origin for CORS
+## My Role
+Main developer: designed and built the front end and back end of the customer and admin modules.
 
-Client-side Vite env (optional, for SDK load):
-
-- `VITE_APP_PAYPAL_CLIENT_ID` - the client id used to load the PayPal JS SDK in the browser (you can reuse the same id)
-
-Endpoints added:
-
-- POST `/api/paypal/create-order` — server creates a PayPal order and returns `{ id }`
-- POST `/api/paypal/capture-order` — server captures an order by id and returns capture result
-
-Notes:
-- The server uses `@paypal/checkout-server-sdk`. Make sure your `server/.env` contains the credentials and restart the server.
-- This is a minimal implementation meant for sandbox/testing. For production you should verify amounts and order contents server-side and create orders from authoritative cart state to avoid tampering.
+## Team
+Picardal, Erin Denzelle B. / BSIT
+Narvaez, Noah Joseph / BSIT
+Rasing, Mark Stephen / BSIT
